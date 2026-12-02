@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-01T20:59:50Z",
+ "generated": "2026-12-02T02:04:46Z",
  "source": "https://www.formula1.com/en/latest",
  "translation": "Google (free, no key) + словарик терминов F1",
  "articles": [
+  {
+   "id": "tUIp2YekalE5Y1oEOsaxk",
+   "slug": "the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi",
+   "title": "The 5 drivers to back in Qualifying in Abu Dhabi",
+   "title_ru": "",
+   "description": "We have looked at the betting markets for Qualifying at the Yas Marina Circuit and assessed the chances of the leading contenders for pole position.",
+   "description_ru": "",
+   "type": "Feature",
+   "published": "2026-12-01T23:39:56.450Z",
+   "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/f_auto/q_auto/v1795974139/fom-website/2026/Qatar/GettyImages-2307396154.jpg",
+   "image_alt": "LUSAIL CITY, QATAR - NOVEMBER 29: Race winner Andrea Kimi Antonelli of Italy and Mercedes AMG",
+   "page": "news/tUIp2YekalE5Y1oEOsaxk.html",
+   "fetched_body": true,
+   "blocks_trimmed": false,
+   "media_done": true,
+   "blocks_version": 3,
+   "body_paras": 24,
+   "media": 10
+  },
   {
    "id": "5hDRHzIBhkz1oEoyKM5Jbx",
    "slug": "the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets",
@@ -9982,26 +10002,6 @@
    "blocks_version": 3,
    "body_paras": 34,
    "media": 16
-  },
-  {
-   "id": "6pbdYv34V9nrlo6P0EoJQQ",
-   "slug": "we-just-have-to-work-it-out-with-him-wolff-admits-russell-struggling-to-find-operating-window-for-mercedes-w17",
-   "title": "Russell struggling with 'difficult' operating window – Wolff",
-   "title_ru": "Рассел борется с «трудным» операционным окном – Вольф",
-   "description": "Toto Wolff believes George Russell has struggled to get the most out of Mercedes' W17 this season due to a “difficult” operating window, with the Briton only finishing eighth in last weekend's United States Grand Prix.",
-   "description_ru": "Тото Вольф считает, что Джордж Рассел изо всех сил пытался получить максимальную отдачу от Mercedes W17 в этом сезоне из-за «трудного» рабочего окна: британец финишировал лишь восьмым на Гран-при США в прошлые выходные.",
-   "type": "News",
-   "published": "2026-10-26T16:57:05.943Z",
-   "url": "https://www.formula1.com/en/latest/article/we-just-have-to-work-it-out-with-him-wolff-admits-russell-struggling-to-find-operating-window-for-mercedes-w17.6pbdYv34V9nrlo6P0EoJQQ",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/f_auto/q_auto/v1791799949/fom-website/2026/Singapore/GettyImages-2298896751.jpg",
-   "image_alt": "Toto Wolff of Mercedes speaks during the FIA team-principals press conference ahead of the Formula",
-   "page": "news/6pbdYv34V9nrlo6P0EoJQQ.html",
-   "fetched_body": true,
-   "blocks_trimmed": false,
-   "media_done": true,
-   "blocks_version": 3,
-   "body_paras": 13,
-   "media": 2
   }
  ],
  "translation_cache": {
