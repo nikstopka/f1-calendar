@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-06T17:50:10.436685+00:00",
+  "updated": "2026-12-06T19:05:34.575421+00:00",
   "current_round": 23,
   "has_sprint": true,
   "driver_standings": [
@@ -10,7 +10,7 @@
       "driver": "Andrea Kimi Antonelli",
       "code": "ANT",
       "team": "Mercedes",
-      "points": 427,
+      "points": 442,
       "wins": 10
     },
     {
@@ -19,8 +19,8 @@
       "driver": "Max Verstappen",
       "code": "VER",
       "team": "Red Bull",
-      "points": 316,
-      "wins": 4
+      "points": 341,
+      "wins": 5
     },
     {
       "pos": 3,
@@ -28,26 +28,26 @@
       "driver": "George Russell",
       "code": "RUS",
       "team": "Mercedes",
-      "points": 282,
+      "points": 292,
       "wins": 3
     },
     {
       "pos": 4,
-      "driver_id": "hamilton",
-      "driver": "Lewis Hamilton",
-      "code": "HAM",
-      "team": "Ferrari",
-      "points": 275,
-      "wins": 1
-    },
-    {
-      "pos": 5,
       "driver_id": "norris",
       "driver": "Lando Norris",
       "code": "NOR",
       "team": "McLaren",
-      "points": 274,
+      "points": 286,
       "wins": 3
+    },
+    {
+      "pos": 5,
+      "driver_id": "hamilton",
+      "driver": "Lewis Hamilton",
+      "code": "HAM",
+      "team": "Ferrari",
+      "points": 283,
+      "wins": 1
     },
     {
       "pos": 6,
@@ -55,7 +55,7 @@
       "driver": "Charles Leclerc",
       "code": "LEC",
       "team": "Ferrari",
-      "points": 256,
+      "points": 262,
       "wins": 1
     },
     {
@@ -64,7 +64,7 @@
       "driver": "Oscar Piastri",
       "code": "PIA",
       "team": "McLaren",
-      "points": 182,
+      "points": 200,
       "wins": 0
     },
     {
@@ -73,7 +73,7 @@
       "driver": "Isack Hadjar",
       "code": "HAD",
       "team": "Red Bull",
-      "points": 126,
+      "points": 130,
       "wins": 0
     },
     {
@@ -91,7 +91,7 @@
       "driver": "Pierre Gasly",
       "code": "GAS",
       "team": "Alpine F1 Team",
-      "points": 52,
+      "points": 54,
       "wins": 0
     },
     {
@@ -118,7 +118,7 @@
       "driver": "Oliver Bearman",
       "code": "BEA",
       "team": "Haas F1 Team",
-      "points": 23,
+      "points": 24,
       "wins": 0
     },
     {
@@ -234,26 +234,26 @@
     {
       "pos": 1,
       "team": "Mercedes",
-      "points": 709,
+      "points": 734,
       "wins": 13
     },
     {
       "pos": 2,
       "team": "Ferrari",
-      "points": 531,
+      "points": 545,
       "wins": 2
     },
     {
       "pos": 3,
-      "team": "Red Bull",
-      "points": 456,
-      "wins": 4
+      "team": "McLaren",
+      "points": 486,
+      "wins": 3
     },
     {
       "pos": 4,
-      "team": "McLaren",
-      "points": 456,
-      "wins": 3
+      "team": "Red Bull",
+      "points": 485,
+      "wins": 5
     },
     {
       "pos": 5,
@@ -264,13 +264,13 @@
     {
       "pos": 6,
       "team": "Alpine F1 Team",
-      "points": 87,
+      "points": 89,
       "wins": 0
     },
     {
       "pos": 7,
       "team": "Haas F1 Team",
-      "points": 31,
+      "points": 32,
       "wins": 0
     },
     {
@@ -886,73 +886,13 @@
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "colapinto",
+          "driver": "Franco Colapinto",
+          "team": "Alpine F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
           "pos": 11,
-          "delta": 0
-        },
-        {
-          "driver_id": "lawson",
-          "driver": "Liam Lawson",
-          "team": "RB F1 Team",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 12,
-          "delta": 0
-        },
-        {
-          "driver_id": "hulkenberg",
-          "driver": "Nico Hülkenberg",
-          "team": "Audi",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 13,
-          "delta": 0
-        },
-        {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 14,
-          "delta": 0
-        },
-        {
-          "driver_id": "piastri",
-          "driver": "Oscar Piastri",
-          "team": "McLaren",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 15,
-          "delta": 0
-        },
-        {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 16,
-          "delta": 0
-        },
-        {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 17,
           "delta": 0
         },
         {
@@ -962,27 +902,57 @@
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 18,
+          "pos": 12,
           "delta": 0
         },
         {
-          "driver_id": "colapinto",
-          "driver": "Franco Colapinto",
-          "team": "Alpine F1 Team",
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "team": "McLaren",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 19,
+          "pos": 13,
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 14,
+          "delta": 0
+        },
+        {
+          "driver_id": "lawson",
+          "driver": "Liam Lawson",
+          "team": "RB F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 15,
+          "delta": 0
+        },
+        {
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 16,
+          "delta": 0
+        },
+        {
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 20,
+          "pos": 17,
           "delta": 0
         },
         {
@@ -992,12 +962,42 @@
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
+          "pos": 18,
+          "delta": 0
+        },
+        {
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "team": "Audi",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 19,
+          "delta": 0
+        },
+        {
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 20,
+          "delta": 0
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
           "pos": 21,
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -1888,24 +1888,24 @@
           "delta": 3
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
-          "sprint_pts": 0,
-          "race_pts": 2,
-          "total_after": 2,
-          "pos": 13,
-          "delta": 2
-        },
-        {
           "driver_id": "bortoleto",
           "driver": "Gabriel Bortoleto",
           "team": "Audi",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 2,
-          "pos": 14,
+          "pos": 13,
           "delta": 0
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": 0,
+          "race_pts": 2,
+          "total_after": 2,
+          "pos": 14,
+          "delta": 2
         },
         {
           "driver_id": "colapinto",
@@ -1918,8 +1918,8 @@
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
           "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -1938,23 +1938,13 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
+          "driver_id": "albon",
+          "driver": "Alexander Albon",
+          "team": "Williams",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
           "pos": 18,
-          "delta": 0
-        },
-        {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 19,
           "delta": 0
         },
         {
@@ -1964,13 +1954,23 @@
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
+          "pos": 19,
+          "delta": 0
+        },
+        {
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 0,
           "pos": 20,
           "delta": 0
         },
         {
-          "driver_id": "albon",
-          "driver": "Alexander Albon",
-          "team": "Williams",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -1978,9 +1978,9 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -2626,9 +2626,9 @@
           "delta": 0
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
+          "driver_id": "bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "team": "Audi",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 2,
@@ -2636,13 +2636,23 @@
           "delta": 0
         },
         {
-          "driver_id": "bortoleto",
-          "driver": "Gabriel Bortoleto",
-          "team": "Audi",
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 2,
           "pos": 14,
+          "delta": 0
+        },
+        {
+          "driver_id": "colapinto",
+          "driver": "Franco Colapinto",
+          "team": "Alpine F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 1,
+          "pos": 15,
           "delta": 0
         },
         {
@@ -2652,27 +2662,27 @@
           "sprint_pts": null,
           "race_pts": 1,
           "total_after": 1,
-          "pos": 15,
+          "pos": 16,
           "delta": 1
         },
         {
-          "driver_id": "colapinto",
-          "driver": "Franco Colapinto",
-          "team": "Alpine F1 Team",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 1,
-          "pos": 16,
-          "delta": 0
-        },
-        {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
           "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
           "pos": 17,
+          "delta": 0
+        },
+        {
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 18,
           "delta": 0
         },
         {
@@ -2682,27 +2692,7 @@
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 18,
-          "delta": 0
-        },
-        {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
           "pos": 19,
-          "delta": 0
-        },
-        {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 20,
           "delta": 0
         },
         {
@@ -2712,12 +2702,22 @@
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
+          "pos": 20,
+          "delta": 0
+        },
+        {
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
           "pos": 21,
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -3518,24 +3518,24 @@
           "delta": 10
         },
         {
-          "driver_id": "norris",
-          "driver": "Lando Norris",
-          "team": "McLaren",
-          "sprint_pts": 8,
-          "race_pts": 18,
-          "total_after": 51,
-          "pos": 4,
-          "delta": 26
-        },
-        {
           "driver_id": "hamilton",
           "driver": "Lewis Hamilton",
           "team": "Ferrari",
           "sprint_pts": 2,
           "race_pts": 8,
           "total_after": 51,
-          "pos": 5,
+          "pos": 4,
           "delta": 10
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "team": "McLaren",
+          "sprint_pts": 8,
+          "race_pts": 18,
+          "total_after": 51,
+          "pos": 5,
+          "delta": 26
         },
         {
           "driver_id": "piastri",
@@ -3598,23 +3598,13 @@
           "delta": 6
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
-          "sprint_pts": 0,
-          "race_pts": 2,
-          "total_after": 4,
-          "pos": 12,
-          "delta": 2
-        },
-        {
           "driver_id": "hadjar",
           "driver": "Isack Hadjar",
           "team": "Red Bull",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 4,
-          "pos": 13,
+          "pos": 12,
           "delta": 0
         },
         {
@@ -3624,8 +3614,18 @@
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 4,
-          "pos": 14,
+          "pos": 13,
           "delta": 0
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": 0,
+          "race_pts": 2,
+          "total_after": 4,
+          "pos": 14,
+          "delta": 2
         },
         {
           "driver_id": "bortoleto",
@@ -3638,28 +3638,28 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 1,
-          "pos": 16,
-          "delta": 0
-        },
-        {
           "driver_id": "albon",
           "driver": "Alexander Albon",
           "team": "Williams",
           "sprint_pts": 0,
           "race_pts": 1,
           "total_after": 1,
-          "pos": 17,
+          "pos": 16,
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 1,
+          "pos": 17,
+          "delta": 0
+        },
+        {
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
           "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -3678,9 +3678,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -3688,8 +3688,8 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -3698,9 +3698,9 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -4620,9 +4620,9 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
+          "driver_id": "albon",
+          "driver": "Alexander Albon",
+          "team": "Williams",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 1,
@@ -4630,9 +4630,9 @@
           "delta": 0
         },
         {
-          "driver_id": "albon",
-          "driver": "Alexander Albon",
-          "team": "Williams",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 1,
@@ -4640,8 +4640,8 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
           "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -4660,9 +4660,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -4670,8 +4670,8 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -4680,9 +4680,9 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -5288,24 +5288,24 @@
           "delta": 15
         },
         {
-          "driver_id": "gasly",
-          "driver": "Pierre Gasly",
-          "team": "Alpine F1 Team",
-          "sprint_pts": null,
-          "race_pts": 6,
-          "total_after": 26,
-          "pos": 9,
-          "delta": 6
-        },
-        {
           "driver_id": "lawson",
           "driver": "Liam Lawson",
           "team": "RB F1 Team",
           "sprint_pts": null,
           "race_pts": 10,
           "total_after": 26,
-          "pos": 10,
+          "pos": 9,
           "delta": 10
+        },
+        {
+          "driver_id": "gasly",
+          "driver": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "sprint_pts": null,
+          "race_pts": 6,
+          "total_after": 26,
+          "pos": 10,
+          "delta": 6
         },
         {
           "driver_id": "bearman",
@@ -5388,9 +5388,9 @@
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -5408,9 +5408,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -5418,8 +5418,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -6126,9 +6126,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -6146,9 +6146,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -6156,8 +6156,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -6724,24 +6724,24 @@
           "delta": 12
         },
         {
-          "driver_id": "leclerc",
-          "driver": "Charles Leclerc",
-          "team": "Ferrari",
-          "sprint_pts": null,
-          "race_pts": 4,
-          "total_after": 79,
-          "pos": 5,
-          "delta": 4
-        },
-        {
           "driver_id": "norris",
           "driver": "Lando Norris",
           "team": "McLaren",
           "sprint_pts": null,
           "race_pts": 6,
           "total_after": 79,
-          "pos": 6,
+          "pos": 5,
           "delta": 6
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "team": "Ferrari",
+          "sprint_pts": null,
+          "race_pts": 4,
+          "total_after": 79,
+          "pos": 6,
+          "delta": 4
         },
         {
           "driver_id": "max_verstappen",
@@ -6864,9 +6864,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -6884,9 +6884,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -6894,8 +6894,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -7776,33 +7776,23 @@
           "delta": 6
         },
         {
-          "driver_id": "bearman",
-          "driver": "Oliver Bearman",
-          "team": "Haas F1 Team",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 18,
-          "pos": 12,
-          "delta": 0
-        },
-        {
           "driver_id": "colapinto",
           "driver": "Franco Colapinto",
           "team": "Alpine F1 Team",
           "sprint_pts": 0,
           "race_pts": 2,
           "total_after": 18,
-          "pos": 13,
+          "pos": 12,
           "delta": 2
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
+          "driver_id": "bearman",
+          "driver": "Oliver Bearman",
+          "team": "Haas F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
-          "total_after": 6,
-          "pos": 14,
+          "total_after": 18,
+          "pos": 13,
           "delta": 0
         },
         {
@@ -7812,8 +7802,18 @@
           "sprint_pts": 0,
           "race_pts": 4,
           "total_after": 6,
-          "pos": 15,
+          "pos": 14,
           "delta": 4
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 6,
+          "pos": 15,
+          "delta": 0
         },
         {
           "driver_id": "albon",
@@ -7846,23 +7846,13 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 19,
-          "delta": 0
-        },
-        {
           "driver_id": "hulkenberg",
           "driver": "Nico Hülkenberg",
           "team": "Audi",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 20,
+          "pos": 19,
           "delta": 0
         },
         {
@@ -7872,13 +7862,23 @@
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 21,
+          "pos": 20,
           "delta": 0
         },
         {
           "driver_id": "bottas",
           "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 21,
+          "delta": 0
+        },
+        {
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -8584,9 +8584,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -8604,9 +8604,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -8614,8 +8614,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -9332,9 +9332,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -9342,9 +9342,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -9352,8 +9352,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -10134,24 +10134,24 @@
           "delta": 23
         },
         {
-          "driver_id": "russell",
-          "driver": "George Russell",
-          "team": "Mercedes",
-          "sprint_pts": 8,
-          "race_pts": 15,
-          "total_after": 183,
-          "pos": 2,
-          "delta": 23
-        },
-        {
           "driver_id": "hamilton",
           "driver": "Lewis Hamilton",
           "team": "Ferrari",
           "sprint_pts": 2,
           "race_pts": 12,
           "total_after": 183,
-          "pos": 3,
+          "pos": 2,
           "delta": 14
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "team": "Mercedes",
+          "sprint_pts": 8,
+          "race_pts": 15,
+          "total_after": 183,
+          "pos": 3,
+          "delta": 23
         },
         {
           "driver_id": "norris",
@@ -10254,24 +10254,24 @@
           "delta": 0
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 6,
-          "pos": 14,
-          "delta": 0
-        },
-        {
           "driver_id": "hulkenberg",
           "driver": "Nico Hülkenberg",
           "team": "Audi",
           "sprint_pts": 0,
           "race_pts": 4,
           "total_after": 6,
-          "pos": 15,
+          "pos": 14,
           "delta": 4
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 6,
+          "pos": 15,
+          "delta": 0
         },
         {
           "driver_id": "albon",
@@ -10284,29 +10284,29 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
-          "sprint_pts": 0,
-          "race_pts": 0,
-          "total_after": 3,
-          "pos": 17,
-          "delta": 0
-        },
-        {
           "driver_id": "alonso",
           "driver": "Fernando Alonso",
           "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 2,
           "total_after": 3,
-          "pos": 18,
+          "pos": 17,
           "delta": 2
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
+          "sprint_pts": 0,
+          "race_pts": 0,
+          "total_after": 3,
+          "pos": 18,
+          "delta": 0
+        },
+        {
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -10324,8 +10324,8 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -10334,9 +10334,9 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -11022,9 +11022,9 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 3,
@@ -11032,9 +11032,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 3,
@@ -11052,9 +11052,9 @@
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -11062,9 +11062,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -11072,8 +11072,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -11740,9 +11740,9 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 3,
@@ -11750,9 +11750,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 3,
@@ -11770,9 +11770,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -11780,9 +11780,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -11790,8 +11790,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -12458,24 +12458,24 @@
           "delta": 0
         },
         {
-          "driver_id": "hulkenberg",
-          "driver": "Nico Hülkenberg",
-          "team": "Audi",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 7,
-          "pos": 15,
-          "delta": 0
-        },
-        {
           "driver_id": "ocon",
           "driver": "Esteban Ocon",
           "team": "Haas F1 Team",
           "sprint_pts": null,
           "race_pts": 4,
           "total_after": 7,
-          "pos": 16,
+          "pos": 15,
           "delta": 4
+        },
+        {
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "team": "Audi",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 7,
+          "pos": 16,
+          "delta": 0
         },
         {
           "driver_id": "sainz",
@@ -12508,9 +12508,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -12518,9 +12518,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -12528,8 +12528,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -13096,24 +13096,24 @@
           "delta": 12
         },
         {
-          "driver_id": "norris",
-          "driver": "Lando Norris",
-          "team": "McLaren",
-          "sprint_pts": null,
-          "race_pts": 2,
-          "total_after": 188,
-          "pos": 5,
-          "delta": 2
-        },
-        {
           "driver_id": "max_verstappen",
           "driver": "Max Verstappen",
           "team": "Red Bull",
           "sprint_pts": null,
           "race_pts": 25,
           "total_after": 188,
-          "pos": 6,
+          "pos": 5,
           "delta": 25
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "team": "McLaren",
+          "sprint_pts": null,
+          "race_pts": 2,
+          "total_after": 188,
+          "pos": 6,
+          "delta": 2
         },
         {
           "driver_id": "piastri",
@@ -13196,14 +13196,14 @@
           "delta": 0
         },
         {
-          "driver_id": "hulkenberg",
-          "driver": "Nico Hülkenberg",
-          "team": "Audi",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
           "sprint_pts": null,
-          "race_pts": 0,
+          "race_pts": 4,
           "total_after": 7,
           "pos": 15,
-          "delta": 0
+          "delta": 4
         },
         {
           "driver_id": "ocon",
@@ -13216,14 +13216,14 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "team": "Audi",
           "sprint_pts": null,
-          "race_pts": 4,
+          "race_pts": 0,
           "total_after": 7,
           "pos": 17,
-          "delta": 4
+          "delta": 0
         },
         {
           "driver_id": "sainz",
@@ -13246,9 +13246,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -13256,9 +13256,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -13266,8 +13266,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -14188,9 +14188,9 @@
           "delta": 0
         },
         {
-          "driver_id": "sainz",
-          "driver": "Carlos Sainz",
-          "team": "Williams",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 7,
@@ -14208,9 +14208,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 7,
@@ -14228,9 +14228,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -14238,8 +14238,8 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
           "team": "Cadillac F1 Team",
           "sprint_pts": 0,
           "race_pts": 0,
@@ -14248,9 +14248,9 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": 0,
           "race_pts": 0,
           "total_after": 0,
@@ -14926,9 +14926,9 @@
           "delta": 0
         },
         {
-          "driver_id": "ocon",
-          "driver": "Esteban Ocon",
-          "team": "Haas F1 Team",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 7,
@@ -14936,9 +14936,9 @@
           "delta": 0
         },
         {
-          "driver_id": "alonso",
-          "driver": "Fernando Alonso",
-          "team": "Aston Martin",
+          "driver_id": "ocon",
+          "driver": "Esteban Ocon",
+          "team": "Haas F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 7,
@@ -14966,9 +14966,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -14976,9 +14976,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -14986,8 +14986,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -15704,9 +15704,9 @@
           "delta": 1
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -15714,9 +15714,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -15724,8 +15724,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -16382,24 +16382,24 @@
           "delta": 0
         },
         {
-          "driver_id": "hulkenberg",
-          "driver": "Nico Hülkenberg",
-          "team": "Audi",
-          "sprint_pts": null,
-          "race_pts": 1,
-          "total_after": 14,
-          "pos": 14,
-          "delta": 1
-        },
-        {
           "driver_id": "bortoleto",
           "driver": "Gabriel Bortoleto",
           "team": "Audi",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 14,
-          "pos": 15,
+          "pos": 14,
           "delta": 0
+        },
+        {
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "team": "Audi",
+          "sprint_pts": null,
+          "race_pts": 1,
+          "total_after": 14,
+          "pos": 15,
+          "delta": 1
         },
         {
           "driver_id": "alonso",
@@ -16432,9 +16432,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -16442,9 +16442,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -16462,8 +16462,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -17120,8 +17120,8 @@
           "delta": 0
         },
         {
-          "driver_id": "hulkenberg",
-          "driver": "Nico Hülkenberg",
+          "driver_id": "bortoleto",
+          "driver": "Gabriel Bortoleto",
           "team": "Audi",
           "sprint_pts": null,
           "race_pts": 0,
@@ -17130,8 +17130,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bortoleto",
-          "driver": "Gabriel Bortoleto",
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
           "team": "Audi",
           "sprint_pts": null,
           "race_pts": 0,
@@ -17170,13 +17170,23 @@
           "delta": 0
         },
         {
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 19,
+          "delta": 0
+        },
+        {
           "driver_id": "stroll",
           "driver": "Lance Stroll",
           "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 19,
+          "pos": 20,
           "delta": 0
         },
         {
@@ -17186,23 +17196,13 @@
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
-          "pos": 20,
+          "pos": 21,
           "delta": 0
         },
         {
           "driver_id": "rafael_camara",
           "driver": "Rafael Camara",
           "team": "Haas F1 Team",
-          "sprint_pts": null,
-          "race_pts": 0,
-          "total_after": 0,
-          "pos": 21,
-          "delta": 0
-        },
-        {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
-          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -17908,9 +17908,9 @@
           "delta": 0
         },
         {
-          "driver_id": "stroll",
-          "driver": "Lance Stroll",
-          "team": "Aston Martin",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -17918,9 +17918,9 @@
           "delta": 0
         },
         {
-          "driver_id": "perez",
-          "driver": "Sergio Pérez",
-          "team": "Cadillac F1 Team",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
           "sprint_pts": null,
           "race_pts": 0,
           "total_after": 0,
@@ -17938,8 +17938,8 @@
           "delta": 0
         },
         {
-          "driver_id": "bottas",
-          "driver": "Valtteri Bottas",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
           "team": "Cadillac F1 Team",
           "sprint_pts": null,
           "race_pts": 0,
@@ -18218,6 +18218,472 @@
           "q1": "1:26.994",
           "q2": "—",
           "q3": "—"
+        }
+      ],
+      "race_results": [
+        {
+          "pos": "1",
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "code": "VER",
+          "team_id": "red_bull",
+          "team": "Red Bull",
+          "grid": 4,
+          "time": "1:27:36.635",
+          "points": 25
+        },
+        {
+          "pos": "2",
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "code": "PIA",
+          "team_id": "mclaren",
+          "team": "McLaren",
+          "grid": 5,
+          "time": "+1.672",
+          "points": 18
+        },
+        {
+          "pos": "3",
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "code": "ANT",
+          "team_id": "mercedes",
+          "team": "Mercedes",
+          "grid": 2,
+          "time": "+2.315",
+          "points": 15
+        },
+        {
+          "pos": "4",
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "code": "NOR",
+          "team_id": "mclaren",
+          "team": "McLaren",
+          "grid": 7,
+          "time": "+8.790",
+          "points": 12
+        },
+        {
+          "pos": "5",
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "code": "RUS",
+          "team_id": "mercedes",
+          "team": "Mercedes",
+          "grid": 3,
+          "time": "+9.533",
+          "points": 10
+        },
+        {
+          "pos": "6",
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "code": "HAM",
+          "team_id": "ferrari",
+          "team": "Ferrari",
+          "grid": 6,
+          "time": "+15.802",
+          "points": 8
+        },
+        {
+          "pos": "7",
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "code": "LEC",
+          "team_id": "ferrari",
+          "team": "Ferrari",
+          "grid": 8,
+          "time": "+17.050",
+          "points": 6
+        },
+        {
+          "pos": "8",
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "code": "HAD",
+          "team_id": "red_bull",
+          "team": "Red Bull",
+          "grid": 1,
+          "time": "+23.772",
+          "points": 4
+        },
+        {
+          "pos": "9",
+          "driver_id": "gasly",
+          "driver": "Pierre Gasly",
+          "code": "GAS",
+          "team_id": "alpine",
+          "team": "Alpine F1 Team",
+          "grid": 11,
+          "time": "+1:14.443",
+          "points": 2
+        },
+        {
+          "pos": "10",
+          "driver_id": "bearman",
+          "driver": "Oliver Bearman",
+          "code": "BEA",
+          "team_id": "haas",
+          "team": "Haas F1 Team",
+          "grid": 14,
+          "time": "+1:23.174",
+          "points": 1
+        },
+        {
+          "pos": "11",
+          "driver_id": "colapinto",
+          "driver": "Franco Colapinto",
+          "code": "COL",
+          "team_id": "alpine",
+          "team": "Alpine F1 Team",
+          "grid": 13,
+          "time": "+1:25.366",
+          "points": 0
+        },
+        {
+          "pos": "12",
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "code": "HUL",
+          "team_id": "audi",
+          "team": "Audi",
+          "grid": 12,
+          "time": "+1:26.310",
+          "points": 0
+        },
+        {
+          "pos": "13",
+          "driver_id": "lawson",
+          "driver": "Liam Lawson",
+          "code": "LAW",
+          "team_id": "rb",
+          "team": "RB F1 Team",
+          "grid": 10,
+          "time": "+1:26.852",
+          "points": 0
+        },
+        {
+          "pos": "14",
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "code": "SAI",
+          "team_id": "williams",
+          "team": "Williams",
+          "grid": 15,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "15",
+          "driver_id": "rafael_camara",
+          "driver": "Rafael Camara",
+          "code": "CAM",
+          "team_id": "haas",
+          "team": "Haas F1 Team",
+          "grid": 18,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "16",
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "code": "ALO",
+          "team_id": "aston_martin",
+          "team": "Aston Martin",
+          "grid": 19,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "17",
+          "driver_id": "albon",
+          "driver": "Alexander Albon",
+          "code": "ALB",
+          "team_id": "williams",
+          "team": "Williams",
+          "grid": 17,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "18",
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "code": "STR",
+          "team_id": "aston_martin",
+          "team": "Aston Martin",
+          "grid": 20,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "19",
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "code": "PER",
+          "team_id": "cadillac",
+          "team": "Cadillac F1 Team",
+          "grid": 22,
+          "time": "Lapped",
+          "points": 0
+        },
+        {
+          "pos": "R",
+          "driver_id": "bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "code": "BOR",
+          "team_id": "audi",
+          "team": "Audi",
+          "grid": 16,
+          "time": "Retired",
+          "points": 0
+        },
+        {
+          "pos": "R",
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "code": "BOT",
+          "team_id": "cadillac",
+          "team": "Cadillac F1 Team",
+          "grid": 21,
+          "time": "Retired",
+          "points": 0
+        },
+        {
+          "pos": "R",
+          "driver_id": "arvid_lindblad",
+          "driver": "Arvid Lindblad",
+          "code": "LIN",
+          "team_id": "rb",
+          "team": "RB F1 Team",
+          "grid": 9,
+          "time": "Retired",
+          "points": 0
+        }
+      ],
+      "points_table": [
+        {
+          "driver_id": "antonelli",
+          "driver": "Andrea Kimi Antonelli",
+          "team": "Mercedes",
+          "sprint_pts": null,
+          "race_pts": 15,
+          "total_after": 442,
+          "pos": 1,
+          "delta": 15
+        },
+        {
+          "driver_id": "max_verstappen",
+          "driver": "Max Verstappen",
+          "team": "Red Bull",
+          "sprint_pts": null,
+          "race_pts": 25,
+          "total_after": 341,
+          "pos": 2,
+          "delta": 25
+        },
+        {
+          "driver_id": "russell",
+          "driver": "George Russell",
+          "team": "Mercedes",
+          "sprint_pts": null,
+          "race_pts": 10,
+          "total_after": 292,
+          "pos": 3,
+          "delta": 10
+        },
+        {
+          "driver_id": "norris",
+          "driver": "Lando Norris",
+          "team": "McLaren",
+          "sprint_pts": null,
+          "race_pts": 12,
+          "total_after": 286,
+          "pos": 4,
+          "delta": 12
+        },
+        {
+          "driver_id": "hamilton",
+          "driver": "Lewis Hamilton",
+          "team": "Ferrari",
+          "sprint_pts": null,
+          "race_pts": 8,
+          "total_after": 283,
+          "pos": 5,
+          "delta": 8
+        },
+        {
+          "driver_id": "leclerc",
+          "driver": "Charles Leclerc",
+          "team": "Ferrari",
+          "sprint_pts": null,
+          "race_pts": 6,
+          "total_after": 262,
+          "pos": 6,
+          "delta": 6
+        },
+        {
+          "driver_id": "piastri",
+          "driver": "Oscar Piastri",
+          "team": "McLaren",
+          "sprint_pts": null,
+          "race_pts": 18,
+          "total_after": 200,
+          "pos": 7,
+          "delta": 18
+        },
+        {
+          "driver_id": "hadjar",
+          "driver": "Isack Hadjar",
+          "team": "Red Bull",
+          "sprint_pts": null,
+          "race_pts": 4,
+          "total_after": 130,
+          "pos": 8,
+          "delta": 4
+        },
+        {
+          "driver_id": "lawson",
+          "driver": "Liam Lawson",
+          "team": "RB F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 91,
+          "pos": 9,
+          "delta": 0
+        },
+        {
+          "driver_id": "gasly",
+          "driver": "Pierre Gasly",
+          "team": "Alpine F1 Team",
+          "sprint_pts": null,
+          "race_pts": 2,
+          "total_after": 54,
+          "pos": 10,
+          "delta": 2
+        },
+        {
+          "driver_id": "arvid_lindblad",
+          "driver": "Arvid Lindblad",
+          "team": "RB F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 38,
+          "pos": 11,
+          "delta": 0
+        },
+        {
+          "driver_id": "colapinto",
+          "driver": "Franco Colapinto",
+          "team": "Alpine F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 35,
+          "pos": 12,
+          "delta": 0
+        },
+        {
+          "driver_id": "bearman",
+          "driver": "Oliver Bearman",
+          "team": "Haas F1 Team",
+          "sprint_pts": null,
+          "race_pts": 1,
+          "total_after": 24,
+          "pos": 13,
+          "delta": 1
+        },
+        {
+          "driver_id": "bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "team": "Audi",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 15,
+          "pos": 14,
+          "delta": 0
+        },
+        {
+          "driver_id": "hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "team": "Audi",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 14,
+          "pos": 15,
+          "delta": 0
+        },
+        {
+          "driver_id": "sainz",
+          "driver": "Carlos Sainz",
+          "team": "Williams",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 11,
+          "pos": 16,
+          "delta": 0
+        },
+        {
+          "driver_id": "alonso",
+          "driver": "Fernando Alonso",
+          "team": "Aston Martin",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 7,
+          "pos": 17,
+          "delta": 0
+        },
+        {
+          "driver_id": "albon",
+          "driver": "Alexander Albon",
+          "team": "Williams",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 5,
+          "pos": 18,
+          "delta": 0
+        },
+        {
+          "driver_id": "bottas",
+          "driver": "Valtteri Bottas",
+          "team": "Cadillac F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 19,
+          "delta": 0
+        },
+        {
+          "driver_id": "stroll",
+          "driver": "Lance Stroll",
+          "team": "Aston Martin",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 20,
+          "delta": 0
+        },
+        {
+          "driver_id": "rafael_camara",
+          "driver": "Rafael Camara",
+          "team": "Haas F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 21,
+          "delta": 0
+        },
+        {
+          "driver_id": "perez",
+          "driver": "Sergio Pérez",
+          "team": "Cadillac F1 Team",
+          "sprint_pts": null,
+          "race_pts": 0,
+          "total_after": 0,
+          "pos": 22,
+          "delta": 0
         }
       ]
     }
