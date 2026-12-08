@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-08T19:50:16Z",
+ "generated": "2026-12-08T22:16:46Z",
  "source": "https://www.formula1.com/en/latest",
  "translation": "Google (free, no key) + словарик терминов F1",
  "articles": [
+  {
+   "id": "3aV6ewbzlCR1oqwJTaPZOK",
+   "slug": "mclaren-lodge-petition-against-norris-abu-dhabi-penalty",
+   "title": "McLaren lodge petition against Norris' Abu Dhabi penalty",
+   "title_ru": "McLaren подал протест против штрафа, наложенного на Норриса в Абу-Даби",
+   "description": "",
+   "description_ru": "",
+   "type": "News",
+   "published": "2026-12-08T21:58:53.745Z",
+   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/f_auto/q_auto/v1796373657/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi___Practice/2308196830.jpg",
+   "image_alt": "ABU DHABI, UNITED ARAB EMIRATES - DECEMBER 04: Lando Norris of Great Britain and McLaren looks on",
+   "page": "news/3aV6ewbzlCR1oqwJTaPZOK.html",
+   "fetched_body": true,
+   "blocks_trimmed": false,
+   "media_done": true,
+   "blocks_version": 3,
+   "body_paras": 7,
+   "media": 2
+  },
   {
    "id": "01fY724VcrrZyLLXmQGfxA",
    "slug": "gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test",
@@ -9982,36 +10002,9 @@
    "blocks_version": 3,
    "body_paras": 12,
    "media": 2
-  },
-  {
-   "id": "5dk3wHeak2yu7xWF0OhsRt",
-   "slug": "piastri-loses-p7-after-being-handed-post-race-penalty-at-mexico-city-gp",
-   "title": "Piastri receives post-race penalty at Mexico City GP",
-   "title_ru": "Пиастри получает штраф после гонки на Гран-при Мехико",
-   "description": "Oscar Piastri has lost his points from the Mexico City Grand Prix after he was deemed to be at fault in a collision with Racing Bulls' Arvid Lindblad.",
-   "description_ru": "Оскар Пиастри потерял свои очки на Гран-при Мехико после того, как его признали виновным в столкновении с игроком Racing Bulls Арвидом Линдбладом.",
-   "type": "News",
-   "published": "2026-11-02T00:37:28.215Z",
-   "url": "https://www.formula1.com/en/latest/article/piastri-loses-p7-after-being-handed-post-race-penalty-at-mexico-city-gp.5dk3wHeak2yu7xWF0OhsRt",
-   "image": "https://media.formula1.com/image/upload/t_16by9North/f_auto/q_auto/v1793572892/trackside-images/2026/F1_Grand_Prix_of_Mexico/2303039644.jpg",
-   "image_alt": "MEXICO CITY, MEXICO - NOVEMBER 01: Seventh placed Oscar Piastri of Australia and McLaren looks on",
-   "page": "",
-   "fetched_body": true,
-   "body_paras": 9,
-   "media": 2,
-   "blocks_trimmed": false,
-   "media_done": true,
-   "blocks_version": 3
   }
  ],
  "translation_cache": {
-  "description::Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit.": "В пятницу Фредди Слейтер уверенно завоевал свою первую поул-позицию в Формуле-2 на трассе Яс-Марина.",
-  "body::Freddie Slater secured his first pole position in Formula 2, with Alex Dunne third and Nikola Tsolov seventh in their title battle.": "Фредди Слейтер завоевал свою первую поул-позицию в Формуле-2, а Алекс Данн и Никола Цолов заняли третье и седьмое места соответственно в борьбе за титул.",
-  "body::Freddie Slater secured his first pole position in Formula 2 in dominant fashion on Friday around Yas Marina Circuit.": "В пятницу Фредди Слейтер уверенно завоевал свою первую поул-позицию в Формуле-2 на трассе Яс-Марина.",
-  "body::The Invicta Racing and Audi Development Driver recovered from losing his first lap to track limits, logging a 1:35.320 on his penultimate attempt to finish more than a quarter of a second clear of the chasing pack.": "Пилот команды Invicta Racing и тест-пилот Audi, потерявший свой первый круг из-за нарушения границ трассы, показал время 1:35,320 в своей предпоследней попытке, финишировав более чем на четверть секунды впереди преследователей.",
-  "body::His closest challenger was Ugo Ugochukwu, who continued his impressive start to F2 with P2 on the grid having taken pole last time out in Qatar.": "Его ближайшим соперником был Уго Угочукву, который продолжил свое впечатляющее начало в Формуле-2, заняв второе место на стартовой решетке после того, как в прошлый раз в Катаре он завоевал поул-позицию.",
-  "body::The Van Amersfoort Racing driver finished 0.268s off top spot, with championship leader Alexander Dunne a further 0.080s back in third.": "Пилот команды Van Amersfoort Racing уступил 0,268 с лидеру чемпионата Александру Данну, который финишировал третьим, отстав еще на 0,080 с.",
-  "body::The Irishman had been down at the lower end of the top 10 in the final minute but produced his best lap at the chequered flag to go ahead of title rival Nikola Tsolov, who finished seventh.": "Ирландец находился в нижней части топ-10 на последней минуте, но показал свой лучший круг под клетчатым флагом, опередив соперника по борьбе за титул Николу Цолова, который финишировал седьмым.",
   "body::MP Motorsport's Oliver Goethe had set the provisional pole time of 1:35.700 before being bumped down to fourth. Slater's Invicta Racing teammate Joshua Duerksen was fifth and is aiming to secure his third consecutive F2 Feature Race win around Yas Marina on Sunday.": "Оливер Гёте из MP Motorsport показал предварительное время поул-позиции 1:35,700, но затем опустился на четвертое место. Напарник Слейтера по команде Invicta Racing Джошуа Дюрксен занял пятое место и стремится одержать свою третью подряд победу в основной гонке Формулы-2 на трассе Яс-Марина в воскресенье.",
   "body::Laurens van Hoepen followed in P6 ahead of Tsolov, Gabriele Mini, Dino Beganovic and Noel Leon, who will start Saturday's Sprint Race from reverse grid pole having finished 10th.": "Лоренс ван Хойпен занял шестое место, опередив Цолова, Габриэле Мини, Дино Бегановича и Ноэля Леона, который стартует в спринтерской гонке в субботу с поул-позиции в обратном порядке, финишировав десятым.",
   "body::For a full report of the FIA Formula 2 Qualifying session in Abu Dhabi, head to the official website here.": "Полный отчет о квалификационной сессии Формулы-2 FIA в Абу-Даби можно найти на официальном сайте здесь.",
@@ -12504,6 +12497,13 @@
   "body::Why is this test important?": "Почему это важно?",
   "body::Pirelli have confirmed they are bringing back the C6 tyre next season, along with two different intermediates for wet weather running.": "Компания Pirelli подтвердила, что в следующем сезоне вернет шины C6, а также две разные промежуточные шины для езды в дождливую погоду.",
   "body::With changes incoming, this test gives the Italian tyre manufacturer the chance to gather crucial data ahead of the 2027 season – although they are unlikely to get any data on their wet weather tyres, given the forecast is for warm and dry conditions.": "Благодаря предстоящим изменениям эти тесты дают итальянскому производителю шин возможность собрать важнейшие данные перед сезоном 2027 года, хотя вряд ли он получит какие-либо данные о своих шинах для влажной погоды, учитывая прогноз теплой и сухой погоды.",
-  "body::It is also an opportunity for the rookies to gain experience and show what they can do, in a bid to impress team bosses and try to seal a seat on the grid for the future.": "Это также возможность для новичков набраться опыта и показать, на что они способны, чтобы произвести впечатление на руководителей команд и попытаться закрепить за собой место на стартовой решетке в будущем."
+  "body::It is also an opportunity for the rookies to gain experience and show what they can do, in a bid to impress team bosses and try to seal a seat on the grid for the future.": "Это также возможность для новичков набраться опыта и показать, на что они способны, чтобы произвести впечатление на руководителей команд и попытаться закрепить за собой место на стартовой решетке в будущем.",
+  "title::McLaren lodge petition against Norris' Abu Dhabi penalty": "McLaren подал протест против штрафа, наложенного на Норриса в Абу-Даби",
+  "body::McLaren have initiated a Right of Review process following the penalty meted out to Lando Norris at the Abu Dhabi Grand Prix.": "Команда McLaren инициировала процедуру пересмотра решения после штрафа, наложенного на Ландо Норриса на Гран-при Абу-Даби.",
+  "body::McLaren have lodged a petition against the stewards of the 2026 Abu Dhabi Grand Prix, as they seek to overturn the five-second penalty handed out to Lando Norris for leaving the track and gaining a lasting advantage in Sunday’s race.": "Команда McLaren подала протест против решения стюардов Гран-при Абу-Даби 2024 года, пытаясь отменить пятисекундный штраф, наложенный на Ландо Норриса за выезд за пределы трассы и получение устойчивого преимущества в воскресной гонке.",
+  "body::Norris had been battling with Mercedes' George Russell over fourth place during the latter stages of the race, a duel that saw Norris ultimately finish ahead in P4. However, the 2025 World Champion was investigated for leaving the track and gaining an advantage during the fight, with the stewards later handing Norris a five-second time penalty.": "На последних этапах гонки Норрис боролся за четвертое место с Джорджем Расселом из Mercedes. В итоге Норрис финишировал впереди, заняв четвертое место. Однако в отношении чемпиона мира 2025 года было проведено расследование в связи с тем, что он выехал за пределы трассы и получил преимущество во время борьбы, и позднее стюарды присудили Норрису штраф в виде пяти секунд.",
+  "body::That elevated Russell to P4 and dropped Norris to P5 in the race standings – which crucially meant that McLaren lost third place in the Teams’ Championship to Red Bull.": "Это позволило Расселлу подняться на четвертое место, а Норрис опустился на пятое место в зачете гонки, что, по сути, означало, что McLaren уступил третье место в Кубке конструкторов команде Red Bull.",
+  "body::A disgruntled Andrea Stella, McLaren Team Principal, hinted immediately after the race that the team were weighing up their position, saying that: “The team disagrees with the decision made by the stewards this evening and will evaluate, within the time limits set forth in the regulations, the possibility of requesting the Right of Review.”": "Раздосадованный Андреа Стелла, руководитель команды McLaren, сразу после гонки намекнул, что команда взвешивает свою позицию, заявив следующее: «Команда не согласна с решением, принятым стюардами сегодня вечером, и в сроки, установленные регламентом, оценит возможность запроса права на пересмотр».",
+  "body::The announcement came at the end of a day of testing at the same Yas Marina Circuit that hosted Sunday’s Abu Dhabi Grand Prix, where Norris and team mate Oscar Piastri – who finished P2 in the season finale, behind winner Max Verstappen – completed tyre testing for McLaren, as reserve driver Leonardo Fornaroli took part in the Young Driver Test.": "Объявление было сделано в конце дня тестов на той же трассе Яс-Марина, где в воскресенье проходил Гран-при Абу-Даби, на котором Норрис и его напарник Оскар Пиастри, финишировавший вторым в заключительной гонке сезона после победителя Макса Ферстаппена, провели тесты шин для McLaren, а резервный пилот Леонардо Форнароли принял участие в тестах молодых пилотов."
  }
 }
