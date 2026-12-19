@@ -1,8 +1,28 @@
 {
- "generated": "2026-12-19T11:43:21Z",
+ "generated": "2026-12-19T14:39:48Z",
  "source": "https://www.formula1.com/en/latest",
  "translation": "Google (free, no key) + словарик терминов F1",
  "articles": [
+  {
+   "id": "QJAdoNtBDiXvoOZAxaROy",
+   "slug": "from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers",
+   "title": "Whatever happened to these one-time Grand Prix racers?",
+   "title_ru": "",
+   "description": "It would be difficult to find a racer who'd say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
+   "description_ru": "",
+   "type": "Feature",
+   "published": "2026-12-19T12:39:03.426Z",
+   "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+   "image": "https://media.formula1.com/image/upload/t_16by9North/f_auto/q_auto/v1793469649/trackside-images/2026/F1_Grand_Prix_of_Mexico___Qualifying/2302872296.jpg",
+   "image_alt": "MEXICO CITY, MEXICO - OCTOBER 31: Ryo Hirakawa of Japan and Haas F1 prepares to drive in the garage",
+   "page": "news/QJAdoNtBDiXvoOZAxaROy.html",
+   "fetched_body": true,
+   "blocks_trimmed": false,
+   "media_done": true,
+   "blocks_version": 3,
+   "body_paras": 28,
+   "media": 14
+  },
   {
    "id": "3xczFJq3qIhQRBDLnohlAl",
    "slug": "exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent",
@@ -9982,26 +10002,6 @@
    "blocks_version": 3,
    "body_paras": 20,
    "media": 8
-  },
-  {
-   "id": "5OvTeCLa83Orw8Qh1cgYC5",
-   "slug": "mercedes-junior-luna-fluxa-cross-to-make-f1-academy-debut-as-las-vegas-wild-card",
-   "title": "Fluxa Cross to make F1 ACADEMY debut as Las Vegas Wild Card",
-   "title_ru": "Fluxa Cross дебютирует в F1 ACADEMY в рамках Las Vegas Wild Card",
-   "description": "F1 ACADEMY have announced that Luna Fluxa Cross will make her series debut as the Wild Card entry for the 2026 season finale in Las Vegas.",
-   "description_ru": "АКАДЕМИЯ F1 объявила, что Луна Флюкса Кросс дебютирует в серии в качестве участника Wild Card финала сезона 2026 года в Лас-Вегасе.",
-   "type": "News",
-   "published": "2026-11-05T17:13:53.127Z",
-   "url": "https://www.formula1.com/en/latest/article/mercedes-junior-luna-fluxa-cross-to-make-f1-academy-debut-as-las-vegas-wild-card.5OvTeCLa83Orw8Qh1cgYC5",
-   "image": "https://media.formula1.com/image/upload/f_auto/q_auto/v1793897252/fom-website/2026/F1%20Academy/Luna%20Fluxa%20Cross.png",
-   "image_alt": "",
-   "page": "news/5OvTeCLa83Orw8Qh1cgYC5.html",
-   "fetched_body": true,
-   "blocks_trimmed": false,
-   "media_done": true,
-   "blocks_version": 3,
-   "body_paras": 9,
-   "media": 1
   }
  ],
  "translation_cache": {
