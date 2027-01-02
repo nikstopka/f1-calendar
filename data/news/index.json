@@ -1,8 +1,28 @@
 {
- "generated": "2027-01-02T03:45:42Z",
+ "generated": "2027-01-02T08:21:33Z",
  "source": "https://www.formula1.com/en/latest",
  "translation": "Google (free, no key) + словарик терминов F1",
  "articles": [
+  {
+   "id": "2VvK2ahHUPxou2WsrxBCKz",
+   "slug": "5-things-to-be-excited-for-in-the-2027-formula-1-season",
+   "title": "5 things to be excited for in the 2027 F1 season",
+   "title_ru": "",
+   "description": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store…",
+   "description_ru": "",
+   "type": "Feature",
+   "published": "2027-01-02T08:18:37.857Z",
+   "url": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+   "image": "https://media.formula1.com/image/upload/t_16by9South/f_auto/q_auto/v1796562623/trackside-images/2026/F1_Grand_Prix_of_Abu_Dhabi/2308523575.jpg",
+   "image_alt": "ABU DHABI, UNITED ARAB EMIRATES - DECEMBER 06: Andrea Kimi Antonelli of Italy driving the (12)",
+   "page": "news/2VvK2ahHUPxou2WsrxBCKz.html",
+   "fetched_body": true,
+   "blocks_trimmed": false,
+   "media_done": true,
+   "blocks_version": 3,
+   "body_paras": 18,
+   "media": 10
+  },
   {
    "id": "4yfR2wuVaUifHgEl5qG3Xl",
    "slug": "lawrence-barrettos-5-bold-predictions-for-the-2027-season",
@@ -9982,26 +10002,6 @@
    "blocks_version": 3,
    "body_paras": 1,
    "media": 0
-  },
-  {
-   "id": "43ghT9dACzjrhxyjTBgKct",
-   "slug": "fp3-verstappen-fastest-from-antonelli-and-norris-ahead-of-sao-paulo-grand-prix",
-   "title": "Verstappen beats Antonelli and Norris in Sao Paulo FP3",
-   "title_ru": "Ферстаппен побеждает Антонелли и Норриса в Сан-Паулу, FP3",
-   "description": "Max Verstappen finished fastest in Free Practice 3 ahead of the Sao Paulo Grand Prix, the Red Bull driver beating Kimi Antonelli and Lando Norris to the top of the leaderboard.",
-   "description_ru": "Макс Ферстаппен финишировал быстрее всех в третьей свободной тренировке перед Гран-при Сан-Паулу, пилот Red Bull опередил Кими Антонелли и Ландо Норриса и поднялся на вершину таблицы лидеров.",
-   "type": "Report",
-   "published": "2026-11-07T15:49:27.616Z",
-   "url": "https://www.formula1.com/en/latest/article/fp3-verstappen-fastest-from-antonelli-and-norris-ahead-of-sao-paulo-grand-prix.43ghT9dACzjrhxyjTBgKct",
-   "image": "https://media.formula1.com/image/upload/t_16by9Centre/f_auto/q_auto/v1794063804/fom-website/2026/Sao%20Paulo%20(Brazil)/GettyImages-2303977165.jpg",
-   "image_alt": "SAO PAULO, BRAZIL - NOVEMBER 07: Max Verstappen of the Netherlands driving the (3) Oracle Red Bull",
-   "page": "news/43ghT9dACzjrhxyjTBgKct.html",
-   "fetched_body": true,
-   "blocks_trimmed": false,
-   "media_done": true,
-   "blocks_version": 3,
-   "body_paras": 18,
-   "media": 2
   }
  ],
  "translation_cache": {
